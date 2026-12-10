@@ -1,7 +1,7 @@
 function Projects() {
   const projects = [
     {
-      title: "Heart Disease Prediction Using Mchine Learning Techniques",
+      title: "Heart Disease Prediction Using Machine Learning Techniques",
       description:
         "A machine learning system for predicting heart disease using multiple classification algorithms such as Logistic Regression ,Random Forest  and ensemble learning techniques such as Voting Classifier. and Developed a web interface using Flask framework.",
       technologies: [

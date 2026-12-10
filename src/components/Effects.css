@@ -1,0 +1,44 @@
+html { scroll-behavior: smooth; }
+
+.fx-progress { position: fixed; top: 0; left: 0; height: 4px; z-index: 100;
+  background: linear-gradient(90deg, #22d3ee, #a78bfa, #f472b6); }
+
+.fx-bg { position: fixed; inset: 0; z-index: 5; pointer-events: none; overflow: hidden;
+  mix-blend-mode: screen; opacity: .2; }
+.fx-bg span { position: absolute; width: 38vmax; height: 38vmax; border-radius: 50%;
+  filter: blur(80px); animation: fx-drift 16s ease-in-out infinite alternate; }
+.fx-bg span:nth-child(1) { background: #06b6d4; top: -10%; left: -10%; }
+.fx-bg span:nth-child(2) { background: #8b5cf6; top: 40%; right: -12%; animation-delay: -6s; }
+.fx-bg span:nth-child(3) { background: #ec4899; bottom: -18%; left: 25%; animation-delay: -11s; }
+@keyframes fx-drift { to { transform: translate(8vw, 10vh) scale(1.2); } }
+
+.fx-enter { animation: fx-up .9s ease both; }
+@keyframes fx-up { from { opacity: 0; transform: translateY(30px); } }
+
+.fx-photo { position: relative; width: min(320px, 70vw); aspect-ratio: 1; margin: 32px auto;
+  z-index: 10; animation: fx-float 6s ease-in-out infinite; }
+.fx-ring { position: absolute; inset: -10px; border-radius: 50%;
+  background: conic-gradient(#22d3ee, #a78bfa, #f472b6, #22d3ee);
+  animation: fx-spin 8s linear infinite; }
+.fx-face { position: relative; width: 100%; height: 100%; border-radius: 50%;
+  object-fit: cover; border: 6px solid #020617; }
+.fx-initials { display: grid; place-items: center; background: #0f172a; color: #fff;
+  font-size: 4rem; font-weight: 800; }
+.fx-chip { position: absolute; padding: 6px 14px; border-radius: 99px; background: #0f172a;
+  color: #e2e8f0; border: 1px solid #a78bfa; font-size: .85rem; font-weight: 600; }
+@keyframes fx-float { 50% { transform: translateY(-14px); } }
+@keyframes fx-spin { to { transform: rotate(360deg); } }
+
+.fx-reveal { opacity: 0; transition: opacity .8s ease, transform .8s ease; }
+.fx-left { transform: translateX(-50px); }
+.fx-right { transform: translateX(50px); }
+.fx-reveal.fx-shown { opacity: 1; transform: none; }
+
+main button, main a { transition: transform .25s ease, box-shadow .25s ease; }
+main button:hover, main a:hover { transform: translateY(-3px); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .fx-bg span, .fx-enter, .fx-photo, .fx-ring { animation: none; }
+  .fx-reveal { opacity: 1; transform: none; transition: none; }
+}
