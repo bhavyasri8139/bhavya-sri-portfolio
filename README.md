@@ -1,16 +1,79 @@
-# React + Vite
+# Bhavya Sri | Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to my personal portfolio! I am an Artificial Intelligence and Data Science student interested in building practical applications and solving real-world problems through technology.
 
-Currently, two official plugins are available:
+This portfolio highlights my technical skills, projects, and learning journey.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🌐 Live Portfolio
 
-## React Compiler
+**Visit my portfolio:** https://bhavya-sri-portfolio-alpha.vercel.app/
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+- **Frontend:** React.js
+- **Build Tool:** Vite
+- **Styling:** Tailwind CSS
+- **Programming:** JavaScript
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Featured Projects
+
+### 1. ProjectIQ – AI Project Intelligence & Risk Advisor
+An AI-powered project management assistant that analyzes project documents to identify scope, risks, blockers, and project health.
+
+Repository: https://github.com/bhavyasri8139/ProjectIQ
+
+### 2. Weather Analytics Dashboard
+A web-based dashboard for exploring weather information and analytics.
+
+Repository: https://github.com/bhavyasri8139/weather-analytics-dashboard
+
+### 3. Email Spam Detection
+A machine learning project focused on classifying emails as spam or legitimate messages.
+
+Repository: https://github.com/bhavyasri8139/email_spam_detection
+
+## 💻 Run Locally
+
+To run this project on your computer:
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/bhavyasri8139/bhavya-sri-portfolio.git
+   ```
+
+2. Navigate to the project folder:
+
+   ```bash
+   cd bhavya-sri-portfolio
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL displayed in your terminal.
+
+## 📦 Build for Production
+
+```bash
+npm run build
+```
+
+## 👩‍💻 About Me
+
+I am continuously improving my skills in programming, data analytics, machine learning, and web development. I enjoy learning new technologies and applying them through hands-on projects.
+
+Thank you for visiting my portfolio!
+
+**GitHub:** https://github.com/bhavyasri8139
+
+
