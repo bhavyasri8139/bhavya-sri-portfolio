@@ -66,3 +66,16 @@ body, .side, .content [class*="rounded"] { transition: background-color .7s, col
 .controls { flex-wrap: wrap; justify-content: flex-end; max-width: calc(100vw - 32px); }
 .side > img { animation: glow 4s ease-in-out 4.5s infinite; }
 .content article:hover { transform: perspective(900px) rotateX(4deg) translateY(-10px) scale(1.02); box-shadow: 0 30px 50px -20px color-mix(in srgb, var(--a) 45%, transparent); }
+
+/* Mobile menu */
+@media (max-width: 1023px) {
+  .side nav { display: flex; position: fixed; top: 0; left: 0; right: 0; z-index: 65; overflow-x: auto; gap: 4px; padding: 10px 64px 10px 10px; background: var(--card); border-bottom: 1px solid var(--a); animation: none; }
+  .side nav a { flex-shrink: 0; padding: 8px 14px; border: 0; border-radius: 99px; font-size: .9rem; }
+  .side nav a.on { background: var(--a); color: var(--bg); }
+  :root[data-mode="day"] .side nav a.on { color: #16181d; }
+  .mode { top: 8px; right: 10px; width: 40px; height: 40px; }
+  .side { padding-top: 80px; }
+  .content section { scroll-margin-top: 60px; padding-inline: 18px; }
+  @keyframes dock { to { top: 80px; left: 24px; width: 132px; height: 132px; border-radius: 16px; } }
+}
+@media (max-width: 1023px) { .content .fx-reveal { transform: none; } .content section { scroll-margin-top: 58px; } }
