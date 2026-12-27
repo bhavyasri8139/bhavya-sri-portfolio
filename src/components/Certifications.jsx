@@ -1,3 +1,7 @@
+import { useState } from "react"
+
+const group = (o) => (/Forage/.test(o) ? "Forage" : /Rochester/.test(o) ? "edX" : o)
+
 function Certifications() {
   const certifications = [
     // ─────────────────────────
@@ -36,22 +40,17 @@ function Certifications() {
       skills: ["Java"],
       certificate: "/certificates/hackerrank-java-basic.pdf",
     },
-
+     {
+      category: "Programming",
+      organization: "HackerRank",
+      title: "SQL  (Basic)",
+      date: "August 2026",
+      skills: ["SQL"],
+      certificate: "/certificates/sql_basic_hackerrank.pdf",
+    },
+    
     // ─────────────────────────
     // Infosys - 1
-    // ─────────────────────────
-    {
-      category: "Web Development",
-      organization: "Infosys Springboard",
-      title: "Front-End Development",
-      date: "April 2025",
-      skills: ["HTML", "CSS", "JavaScript"],
-      certificate:
-        "/certificates/infosys-frontend-development.pdf",
-    },
-
-    // ─────────────────────────
-    // Infosys - 2
     // ─────────────────────────
     {
       category: "Generative AI",
@@ -63,8 +62,44 @@ function Certifications() {
         "/certificates/infosys-prompt-engineering.pdf",
     },
 
+    {
+      category: "Agile",
+      organization: "Infosys Springboard",
+      title: "Agile Scrum in Practice",
+      date: "April 2026",
+      skills: ["Agile", "Scrum"],
+      certificate: "/certificates/infosys-agile-scrum.pdf",
+    },
+
+    {
+      category: "AI",
+      organization: "Infosys Springboard",
+      title: "Introduction to Natural Language Processing",
+      date: "April 2026",
+      skills: ["NLP"],
+      certificate: "/certificates/infosys-nlp.pdf",
+    },
+
+    {
+      category: "AI",
+      organization: "Infosys Springboard",
+      title: "Introduction to Artificial Intelligence",
+      date: "April 2026",
+      skills: ["Artificial Intelligence"],
+      certificate: "/certificates/infosys-intro-ai.pdf",
+    },
+
+    {
+      category: "Generative AI",
+      organization: "Cisco Netacad",
+      title: "Core Generative AI Skills",
+      date: "November 2026",
+      skills: ["Generative AI"],
+      certificate: "/certificates/cisco-core-genai.pdf",
+    },
+
     // ─────────────────────────
-    // NPTEL
+    // NPTEL - 1
     // ─────────────────────────
     {
       category: "Programming",
@@ -74,6 +109,19 @@ function Certifications() {
       skills: ["Python", "Data Science"],
       certificate:
         "/certificates/nptel-python-data-science.pdf",
+    },
+
+    // ─────────────────────────
+    // NPTEL -2
+    // ─────────────────────────
+    {
+      category: "Internet Of Things",
+      organization: "NPTEL",
+      title: "Introduction to Internet Of Things",
+      date: "October 2025",
+      skills: ["IoT Fundamentals", "IoT Architecture", "Sensors & Actuators", "IoT Networking"],
+      certificate:
+        "/certificates/Introduction to Internet of Things.pdf",
     },
 
     // ─────────────────────────
@@ -144,6 +192,10 @@ function Certifications() {
     },
   ]
 
+  const [pick, setPick] = useState("All")
+  const groups = ["All", ...new Set(certifications.map((c) => group(c.organization)))]
+  const shown = certifications.filter((c) => pick === "All" || group(c.organization) === pick)
+
   return (
     <section
       id="certifications"
@@ -170,9 +222,17 @@ function Certifications() {
         </div>
 
         {/* Certification Grid */}
+        <div className="filters">
+          {groups.map((g) => (
+            <button key={g} aria-pressed={pick === g} onClick={() => setPick(g)}>
+              {g} <small>{certifications.filter((c) => g === "All" || group(c.organization) === g).length}</small>
+            </button>
+          ))}
+        </div>
+
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
 
-          {certifications.map((certification) => (
+          {shown.map((certification) => (
             <article
               key={`${certification.organization}-${certification.title}`}
               className="group flex min-h-[300px] flex-col rounded-2xl border border-white/10 bg-slate-950/60 p-5 transition duration-300 hover:-translate-y-1 hover:border-violet-300/30 hover:shadow-xl hover:shadow-violet-500/5"

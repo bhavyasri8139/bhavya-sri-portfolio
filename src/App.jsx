@@ -1,5 +1,9 @@
-import Navbar from "./components/Navbar"
-import Hero from "./components/Hero"
+import { useState } from "react"
+import Reel, { Marquee } from "./components/Reel"
+import Sidebar from "./components/Sidebar"
+import "./template.css"
+import "./themes.css"
+import { Network, Controls, Intro } from "./components/Motion"
 import About from "./components/About"
 import Skills from "./components/Skills"
 import Projects from "./components/Projects"
@@ -7,28 +11,28 @@ import Internships from "./components/Internships"
 import Certifications from "./components/Certifications"
 import Contact from "./components/Contact"
 import Footer from "./components/Footer"
-import { Background, ScrollProgress, ProfilePhoto, Reveal } from "./components/Effects"
+import { Background, ScrollProgress, Reveal } from "./components/Effects"
 
 const sections = [About, Skills, Projects, Internships, Certifications, Contact]
 
 function App() {
+  const [ready, setReady] = useState(false)
+  if (!ready) return <Reel onDone={() => setReady(true)} />
+
   return (
-    <div className="min-h-screen bg-slate-950 overflow-x-clip">
+    <div className="min-h-screen overflow-x-clip">
       <ScrollProgress />
       <Background />
-      <Navbar />
+      <Network />
+      <Intro />
+      <Controls />
+      <Sidebar />
 
-      <main>
-        <div className="grid items-center lg:grid-cols-[1fr_auto] lg:pr-16">
-          <div className="min-w-0 fx-enter">
-            <Hero />
-          </div>
-          <ProfilePhoto />
-        </div>
-
+      <main className="content">
         {sections.map((Section, i) => (
-          <Reveal key={i} from={i % 2 ? "right" : "left"}>
+          <Reveal key={i} >
             <Section />
+            <Marquee />
           </Reveal>
         ))}
       </main>

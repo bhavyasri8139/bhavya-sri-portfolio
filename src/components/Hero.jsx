@@ -44,9 +44,7 @@ function Hero() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="animated-button rounded-xl border border-white/10 bg-slate-900/60 px-6 py-3 font-semibold text-white hover:bg-slate-800"
-              >
-                
-              </a>
+              >Download resume</a>
 
             </div>
 

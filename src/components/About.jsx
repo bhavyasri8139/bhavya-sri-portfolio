@@ -32,7 +32,7 @@ function About() {
             <p className="mt-6 text-lg leading-8 text-gray-400">
               I am an undergraduate student pursuing a B.Tech in
               Artificial Intelligence and Data Science, with a strong
-              interest in Cloud Computing, Artificial Intelligence,
+              interest in  Artificial Intelligence,Web Development
               Machine Learning, and Data Analytics.
             </p>
 
@@ -113,6 +113,18 @@ function About() {
 
               </div>
 
+              <div className="rounded-xl border border-white/10 bg-slate-950 p-5">
+
+                <p className="text-xs text-gray-500">
+                  10th Grade
+                </p>
+
+                <p className="mt-2 font-semibold text-white">
+                  596 / 600
+                </p>
+
+              </div>
+
             </div>
 
           </div>
@@ -124,7 +136,7 @@ function About() {
 
           <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-6 transition hover:-translate-y-1 hover:border-violet-300/30">
             <h3 className="text-lg font-semibold text-white">
-              ☁️ Cloud
+              Cloud
             </h3>
 
             <p className="mt-3 text-sm leading-6 text-gray-400">
@@ -134,7 +146,7 @@ function About() {
 
           <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-6 transition hover:-translate-y-1 hover:border-violet-300/30">
             <h3 className="text-lg font-semibold text-white">
-              🤖 AI & ML
+              AI & ML
             </h3>
 
             <p className="mt-3 text-sm leading-6 text-gray-400">
@@ -144,18 +156,18 @@ function About() {
 
           <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-6 transition hover:-translate-y-1 hover:border-violet-300/30">
             <h3 className="text-lg font-semibold text-white">
-              📊 Data
+              Data
             </h3>
 
             <p className="mt-3 text-sm leading-6 text-gray-400">
               Interested in data analysis, visualization, and
-              data-driven solutions.
+              data-driven solutions and using tools like PowerBi , Tableau for Dashboards and Visualization .
             </p>
           </div>
 
           <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-6 transition hover:-translate-y-1 hover:border-violet-300/30">
             <h3 className="text-lg font-semibold text-white">
-              💻 Development
+              Development
             </h3>
 
             <p className="mt-3 text-sm leading-6 text-gray-400">
