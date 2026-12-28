@@ -1,9 +1,8 @@
 function Projects() {
-  const projects = [
-    {
-      title: "Heart Disease Prediction Using Machine Learning Techniques",
+     {
+      title: "The Cardio-Computational Matrix (HeartHealthAI)",
       description:
-        "A machine learning system for predicting heart disease using multiple classification algorithms such as Logistic Regression ,Random Forest  and ensemble learning techniques such as Voting Classifier. and Developed a web interface using Flask framework.",
+        "A Flask web app that estimates 10-year coronary heart disease risk from Framingham Heart Study data, using a soft voting ensemble of Logistic Regression and Random Forest. Published at an IEEE conference.",
       technologies: [
         "Python",
         "Scikit-learn",
@@ -13,8 +12,8 @@ function Projects() {
         "Flask"
       ],
       type: "AI / Machine Learning",
-      github: "#",
-      //demo: "#",
+      github: "https://github.com/bhavyasri8139/HeartHealthAI",
+      demo: "https://hearthealthai.onrender.com",
     },
 
     {
