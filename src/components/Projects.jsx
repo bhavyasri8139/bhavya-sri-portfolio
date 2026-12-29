@@ -1,4 +1,5 @@
 function Projects() {
+     const projects = [
      {
       title: "The Cardio-Computational Matrix (HeartHealthAI)",
       description:
